@@ -1,18 +1,18 @@
-[
-  {
-    "datetime": 1796512688,
-    "type": "unofficial",
-    "version": "24.0",
-    "files": [
-      {
-        "filename": "lineage-24.0-20261205-UNOFFICIAL-tank.zip",
-        "os_patch_level": "2026-11-01",
-        "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4552:117398,payload.bin:4552:1734798414,payload_properties.txt:1734803024:156,apex_info.pb:2044:1448,care_map.pb:3539:966,metadata:69:673,metadata.pb:810:1186",
-        "sha256": "46df1b1db94823f34c3ab217f235dbe95ecf129f26b4914df83c5530974500e2",
-        "size": 1734806423,
-        "url": "https://github.com/viquituKings/android_device_motorola_tank/releases/download/v24.0-20261205-3/lineage-24.0-20261205-UNOFFICIAL-tank.zip"
-      }
-    ]
-  }
-]
+{
+  "response": [
+    {
+      "maintainer": "viquituKings",
+      "oem": "Motorola",
+      "device": "Motorola Edge 50",
+      "filename": "crDroidAndroid-17.0-20261215-tank-v13.2.zip",
+      "download": "https://github.com/viquituKings/android_device_motorola_tank/releases/download/crdroid-v13.2-20261215/crDroidAndroid-17.0-20261215-tank-v13.2.zip",
+      "timestamp": 1797376809,
+      "sha256": "82df20a7089b0b8b3edc8ea7d4e600df4bf3ebf5bc98dbbfd28f2ea29acd03a8",
+      "size": 1865540852,
+      "version": "13.2",
+      "buildtype": "Monthly",
+      "os_patch_level": "2026-12-01",
+      "os_sdk_level": 37
+    }
+  ]
+}

@@ -44,28 +44,28 @@ def main() -> None:
     size = os.path.getsize(zip_path)
     digest = sha256_file(zip_path)
 
-    m = re.match(r"lineage-([0-9.]+)-\d+-([A-Za-z]+)-", filename)
-    version = m.group(1) if m else "24.0"
-    build_type = m.group(2).lower() if m else "unofficial"
+    m = re.search(r"-v([0-9.]+)\.zip$", filename)
+    version = m.group(1) if m else "13.2"
+    build_type = "Monthly"
 
-    entry = [
-        {
-            "datetime": int(meta["post-timestamp"]),
-            "type": build_type,
-            "version": version,
-            "files": [
-                {
-                    "filename": filename,
-                    "os_patch_level": meta.get("post-security-patch-level", ""),
-                    "os_sdk_level": int(meta.get("post-sdk-level", "37")),
-                    "ota_property_files": meta.get("ota-property-files", ""),
-                    "sha256": digest,
-                    "size": size,
-                    "url": download_url,
-                }
-            ],
-        }
-    ]
+    entry = {
+        "response": [
+            {
+                "maintainer": "viquituKings",
+                "oem": "Motorola",
+                "device": "Motorola Edge 50",
+                "filename": filename,
+                "download": download_url,
+                "timestamp": int(meta["post-timestamp"]),
+                "sha256": digest,
+                "size": size,
+                "version": version,
+                "buildtype": build_type,
+                "os_patch_level": meta.get("post-security-patch-level", ""),
+                "os_sdk_level": int(meta.get("post-sdk-level", "37")),
+            }
+        ]
+    }
 
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(entry, f, indent=2)
