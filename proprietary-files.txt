@@ -256,6 +256,8 @@ vendor/lib64/com.qti.feature2.swmf.so
 vendor/lib64/camera/com.qti.tuned.default.bin
 
 # Charger firmware
+vendor/firmware/cps4038.bin
+vendor/firmware/sc9624.bin
 
 # Display calibration data
 
