@@ -359,6 +359,12 @@ vendor/etc/sensors/config/sns_tilt_to_wake.json
 vendor/etc/sensors/sns_reg_config
 
 # Thermal engine - configs
+vendor/etc/thermal-engine-tank-camera.conf
+vendor/etc/thermal-engine-tank-fastc.conf
+vendor/etc/thermal-engine-tank-game-perf.conf
+vendor/etc/thermal-engine-tank-gb.conf
+vendor/etc/thermal-engine-tank-perf.conf
+vendor/etc/thermal-engine-tank.conf
 vendor/etc/thermal-engine.conf
 
 # Touchscreen firmware
